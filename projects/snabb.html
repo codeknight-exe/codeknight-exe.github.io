@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snabb &mdash; codeknight-exe</title>
+  <meta name="description" content="Snabb is a fast, lightweight, open-source multi-connection download manager for Windows built with Rust, Tauri v2, React, TypeScript, Tokio, and SQLite.">
+  <link rel="canonical" href="https://codeknight-exe.github.io/projects/snabb.html">
+  <meta name="theme-color" content="#112E24">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="codeknight-exe">
+  <meta property="og:title" content="Snabb &mdash; codeknight-exe">
+  <meta property="og:description" content="Fast, lightweight, open-source multi-connection download manager for Windows built with Rust, Tauri v2, React, and Tokio.">
+  <meta property="og:url" content="https://codeknight-exe.github.io/projects/snabb.html">
+  <meta property="og:image" content="https://codeknight-exe.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Snabb &mdash; codeknight-exe">
+  <meta name="twitter:description" content="Open-source multi-connection download manager built with Rust, Tauri v2, React, and Tokio.">
+  <meta name="twitter:image" content="https://codeknight-exe.github.io/og-image.png">
+
+  <link rel="icon" href="../avatar.png" type="image/jpeg">
+  <link rel="stylesheet" href="../styles.css?v=13">
+  <script src="../main.js?v=13" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Snabb",
+    "description": "Fast, lightweight, open-source multi-connection download manager for Windows built with Rust, Tauri v2, React, TypeScript, Tokio, and SQLite.",
+    "url": "https://codeknight-exe.github.io/projects/snabb.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows",
+    "softwareVersion": "0.1.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "codeRepository": "https://github.com/codeknight-exe/snabb",
+    "author": {
+      "@type": "Person",
+      "name": "codeknight-exe",
+      "url": "https://github.com/codeknight-exe"
+    }
+  }
+  </script>
+</head>
+<body id="top" class="theme-snabb">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Desktop Vertical Left Rail -->
+  <aside class="desktop-rail" aria-label="Primary navigation">
+    <a class="rail-avatar" href="../index.html" aria-label="codeknight-exe home">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="40" height="40">
+    </a>
+    <nav class="rail-links">
+      <a class="rail-link" href="../index.html">codeknight-exe</a>
+      <a class="rail-link" href="../index.html#projects" aria-current="page">Projects</a>
+      <a class="rail-link" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <span class="rail-dot" aria-hidden="true"></span>
+  </aside>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="../index.html">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="30" height="30">
+      <span>codeknight-exe</span>
+    </a>
+    <a class="mobile-gh" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+  </header>
+
+  <main id="main">
+    <!-- Header Band — Deep Forest Green #112E24 -->
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-inner">
+        <a class="back-link" href="../index.html">&#8592; Back to codeknight-exe</a>
+
+        <div class="case-title-row">
+          <span class="case-index">01</span>
+          <span class="case-platform">Windows &middot; MIT</span>
+        </div>
+
+        <div class="case-heading-row">
+          <img class="case-logo" src="../assets/snabb-logo.png" alt="Snabb logo" width="88" height="88">
+          <h1 id="project-title" class="case-title">Snabb</h1>
+        </div>
+        <p class="case-summary">Fast, lightweight, open-source multi-connection download manager for Windows built with Rust (2024 edition), Tauri v2, React + TypeScript + Tailwind CSS, Tokio, and SQLite.</p>
+
+        <ul class="pill-row case-pills" aria-label="Core stack">
+          <li class="pill">Rust (2024)</li>
+          <li class="pill">Tauri v2</li>
+          <li class="pill">React + TypeScript</li>
+          <li class="pill">Tailwind CSS</li>
+          <li class="pill">Tokio</li>
+          <li class="pill">SQLite (WAL)</li>
+          <li class="pill">Axum</li>
+        </ul>
+
+        <div class="case-actions">
+          <a class="btn btn-cream" href="https://github.com/codeknight-exe/snabb" target="_blank" rel="noopener noreferrer">View on GitHub &#8599;</a>
+          <a class="btn btn-outline-cream" href="https://github.com/codeknight-exe/snabb/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">Release v0.1.0 &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview — Warm Vintage Cream #F2E6CE -->
+    <section class="case-band band-cream" aria-labelledby="overview-heading">
+      <div class="case-inner">
+        <p class="band-label">Overview</p>
+        <h2 id="overview-heading" class="band-heading">Parallel downloads without the bloat.</h2>
+        <div class="prose">
+          <p>Snabb is engineered to bypass per-connection server throttling and HTTP/2 single-socket head-of-line blocking by opening up to 32 independent HTTP/1.1 TCP sockets (<code>.http1_only()</code> + <code>TCP_NODELAY</code>). When a worker finishes early, dynamic work-stealing splits the largest remaining active segment in half so every socket stays productive until completion.</p>
+          <p>To keep writes fast and crash-safe on Windows, a dedicated <code>snabb-writer</code> OS thread drains a bounded <code>64 MiB</code> RAM disk-cache queue using NTFS sparse files (<code>FSCTL_SET_SPARSE</code>), while exact byte offsets per segment are persisted in embedded SQLite running in WAL mode. Release builds are tuned with LTO and symbol stripping into a compact standalone executable (~8.9 MB).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features — Deep Forest Green #112E24 -->
+    <section class="case-band band-forest" aria-labelledby="features-heading">
+      <div class="case-inner">
+        <p class="band-label">Features</p>
+        <h2 id="features-heading" class="band-heading">Key Features</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3 class="feature-title">True Parallel HTTP/1.1 Engine</h3>
+            <p>Opens up to 32 independent TCP sockets (<code>.http1_only()</code> + <code>TCP_NODELAY</code>) to bypass per-connection limits and avoid HTTP/2 single-socket head-of-line blocking.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Dynamic Work-Stealing</h3>
+            <p>Finished workers split the largest remaining active segment in half (<code>4 MiB</code> minimum threshold, up to <code>256</code> total splits) to help clear slow chunks immediately.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">High-Throughput Disk Writer</h3>
+            <p>Dedicated <code>snabb-writer</code> OS thread behind a bounded <code>64 MiB</code> RAM disk-cache queue with Windows <code>FSCTL_SET_SPARSE</code> to avoid NTFS <code>FO_SYNCHRONOUS_IO</code> lock contention and VDL zero-filling.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Crash-Safe Pause &amp; Resume</h3>
+            <p>Persists exact byte offsets per segment inside embedded SQLite (WAL mode) so interrupted downloads can resume cleanly.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">IDM-Style Download File Info</h3>
+            <p>Auto-probes filename, size, MIME type, and range support; supports category routing, batch URL lists, and custom <code>Referer</code>, <code>Cookies</code>, and <code>User-Agent</code> headers.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Clipboard Monitor &amp; MV3 Extension</h3>
+            <p>Includes a toggleable zero-extension clipboard monitor for direct download links plus an optional Chrome/Brave/Edge extension using a token-protected local Axum bridge (<code>127.0.0.1:17892</code>).</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Compact Single Binary</h3>
+            <p>Release profile configured with <code>opt-level = 3</code>, <code>lto = true</code>, <code>codegen-units = 1</code>, <code>strip = true</code>, and <code>trim-paths = "object"</code> (~8.9 MB standalone <code>.exe</code>).</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">System Tray &amp; Single Instance</h3>
+            <p>Closing the window minimizes Snabb to the system tray so active downloads continue uninterrupted in the background.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Architecture — Warm Vintage Cream #F2E6CE -->
+    <section class="case-band band-cream" aria-labelledby="arch-heading">
+      <div class="case-inner">
+        <p class="band-label">Stack &amp; Structure</p>
+        <h2 id="arch-heading" class="band-heading">Tech Stack &amp; Architecture</h2>
+        <div class="arch-grid">
+          <div>
+            <ul class="arch-list">
+              <li><strong>Core Backend</strong><span>Rust (2024 edition), Tokio async runtime</span></li>
+              <li><strong>Desktop Shell</strong><span>Tauri v2 (single-instance, system tray, IPC)</span></li>
+              <li><strong>Frontend UI</strong><span>React, TypeScript, Tailwind CSS</span></li>
+              <li><strong>Persistence</strong><span>Embedded SQLite (WAL mode)</span></li>
+              <li><strong>Browser Bridge</strong><span>Localhost Axum server (<code>127.0.0.1:17892</code>) + Manifest V3 extension</span></li>
+              <li><strong>License</strong><span>MIT</span></li>
+            </ul>
+            <p class="note-line">Languages:</p>
+            <ul class="lang-chips" aria-label="GitHub repository languages">
+              <li>Rust</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>NSIS</li>
+              <li>CSS</li>
+              <li>HTML</li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="code-caption">Repository Layout</p>
+            <pre class="code-block"><code>snabb/
+├── src-tauri/
+│   ├── Cargo.toml
+│   └── src/
+│       ├── lib.rs             # Tauri v2 setup, single-instance, tray
+│       ├── commands.rs        # Tauri IPC commands
+│       ├── db.rs              # Embedded SQLite persistence
+│       ├── server.rs          # Localhost Axum bridge server
+│       └── engine/
+│           ├── mod.rs         # Coordinator &amp; HTTP/1.1 workers
+│           ├── probe.rs       # HEAD / Range GET probe
+│           ├── segment.rs     # Range splitter &amp; work-stealing
+│           └── writer.rs      # Dedicated writer &amp; 64 MiB queue
+├── src/                       # React + TypeScript + Tailwind UI
+└── extension/                 # Manifest V3 browser extension</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Build & Extension Setup — Oxblood Crimson #7E1717 -->
+    <section class="case-band band-oxblood" aria-labelledby="build-heading">
+      <div class="case-inner">
+        <p class="band-label">Build &amp; Usage</p>
+        <h2 id="build-heading" class="band-heading">How to Build &amp; Run</h2>
+        <div class="build-steps">
+          <div>
+            <p class="code-caption">Development &amp; Release Build</p>
+            <pre class="code-block"><code># Install frontend dependencies
+npm install
+
+# Run in dev mode
+npm run tauri dev
+
+# Build optimized standalone release executable
+npm run tauri build -- --no-bundle</code></pre>
+            <p class="note-line">On Windows with MinGW-w64 (<code>x86_64-pc-windows-gnu</code>), set <code>$env:RUSTUP_TOOLCHAIN = "stable-x86_64-pc-windows-gnu"</code>.</p>
+          </div>
+
+          <div>
+            <p class="code-caption">Optional Browser Extension (MV3)</p>
+            <div class="prose">
+              <p>Open <code>brave://extensions</code>, <code>chrome://extensions</code>, or <code>edge://extensions</code>, enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the <code>extension/</code> folder. Copy the <strong>Bridge Token</strong> from Snabb <strong>Settings</strong> and paste it into the extension popup to enable the right-click <strong>&ldquo;Download with Snabb&rdquo;</strong> menu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Previous / Next Navigation -->
+    <nav class="project-nav-strip" aria-label="Project navigation">
+      <div class="project-nav-grid">
+        <a class="project-nav-link" href="melopair.html">
+          <span class="project-nav-dir">&#8592; Previous Project</span>
+          <span class="project-nav-name">03 &middot; MeloPair</span>
+        </a>
+        <a class="project-nav-link align-right" href="visor.html">
+          <span class="project-nav-dir">Next Project &#8594;</span>
+          <span class="project-nav-name">02 &middot; Visor</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Footer — Jet Black #0E0E0E -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-wordmark">codeknight-exe</p>
+        <p class="footer-sub">Desktop &amp; Android Developer</p>
+      </div>
+      <a class="btn btn-cream" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">github.com/codeknight-exe &#8599;</a>
+      <div class="footer-note">
+        <span>&copy; 2026 codeknight-exe</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects">Work</a>
+    <a href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="nav-top" href="#top">Top &#8593;</a>
+  </nav>
+</body>
+</html>

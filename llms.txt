@@ -1,0 +1,12 @@
+# codeknight-exe
+
+> Student developer building desktop and Android apps.
+
+- GitHub: https://github.com/codeknight-exe
+- Portfolio: https://codeknight-exe.github.io/
+
+## Projects
+
+- [Snabb](https://codeknight-exe.github.io/projects/snabb.html): Fast, lightweight, open-source multi-connection download manager for Windows built with Rust (2024 edition), Tauri v2, React, TypeScript, Tailwind CSS, Tokio, and SQLite. Repository: https://github.com/codeknight-exe/snabb (v0.1.0, MIT)
+- [Visor](https://codeknight-exe.github.io/projects/visor.html): Ultra-low-RAM native Windows 11 live wallpaper engine built with C++20, Win32, Direct3D 11, Media Foundation, HLSL shaders, and Liquid Glass UI. Repository: https://github.com/codeknight-exe/visor (v1.0.1)
+- [MeloPair](https://codeknight-exe.github.io/projects/melopair.html): Native Kotlin and Jetpack Compose Android music player with dual-deck equal-power crossfading, self-healing stream caching, synced rooms, lyrics, offline playback, and custom DSP effects. Repository: https://github.com/codeknight-exe/melopair-android (v4.3.26, GPL-3.0)

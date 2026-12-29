@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visor &mdash; codeknight-exe</title>
+  <meta name="description" content="Visor is an ultra-low-RAM native Windows 11 live wallpaper engine built with C++20, Win32, Direct3D 11, Media Foundation, and a Liquid Glass Settings UI.">
+  <link rel="canonical" href="https://codeknight-exe.github.io/projects/visor.html">
+  <meta name="theme-color" content="#F2E6CE">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="codeknight-exe">
+  <meta property="og:title" content="Visor &mdash; codeknight-exe">
+  <meta property="og:description" content="Ultra-low-RAM native Windows 11 live wallpaper engine built with C++20, D3D11, Media Foundation, and Liquid Glass UI.">
+  <meta property="og:url" content="https://codeknight-exe.github.io/projects/visor.html">
+  <meta property="og:image" content="https://codeknight-exe.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Visor &mdash; codeknight-exe">
+  <meta name="twitter:description" content="Ultra-low-RAM native Windows 11 live wallpaper engine (C++20 + D3D11 + Media Foundation).">
+  <meta name="twitter:image" content="https://codeknight-exe.github.io/og-image.png">
+
+  <link rel="icon" href="../avatar.png" type="image/jpeg">
+  <link rel="stylesheet" href="../styles.css?v=13">
+  <script src="../main.js?v=13" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Visor",
+    "description": "Ultra-low-RAM native Windows 11 live wallpaper engine built with C++20, Win32, Direct3D 11, Media Foundation, and Liquid Glass UI.",
+    "url": "https://codeknight-exe.github.io/projects/visor.html",
+    "applicationCategory": "DesktopEnhancementApplication",
+    "operatingSystem": "Windows 11",
+    "softwareVersion": "1.0.1",
+    "codeRepository": "https://github.com/codeknight-exe/visor",
+    "author": {
+      "@type": "Person",
+      "name": "codeknight-exe",
+      "url": "https://github.com/codeknight-exe"
+    }
+  }
+  </script>
+</head>
+<body id="top" class="theme-visor">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Desktop Vertical Left Rail -->
+  <aside class="desktop-rail" aria-label="Primary navigation">
+    <a class="rail-avatar" href="../index.html" aria-label="codeknight-exe home">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="40" height="40">
+    </a>
+    <nav class="rail-links">
+      <a class="rail-link" href="../index.html">codeknight-exe</a>
+      <a class="rail-link" href="../index.html#projects" aria-current="page">Projects</a>
+      <a class="rail-link" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <span class="rail-dot" aria-hidden="true"></span>
+  </aside>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="../index.html">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="30" height="30">
+      <span>codeknight-exe</span>
+    </a>
+    <a class="mobile-gh" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+  </header>
+
+  <main id="main">
+    <!-- Header Band — Warm Vintage Cream #F2E6CE -->
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-inner">
+        <a class="back-link" href="../index.html">&#8592; Back to codeknight-exe</a>
+
+        <div class="case-title-row">
+          <span class="case-index">02</span>
+          <span class="case-platform">Windows 11 &middot; C++20</span>
+        </div>
+
+        <div class="case-heading-row">
+          <img class="case-logo" src="../assets/visor-logo.png" alt="Visor logo" width="88" height="88">
+          <h1 id="project-title" class="case-title">Visor</h1>
+        </div>
+        <p class="case-summary">Ultra-low-RAM native Windows 11 live wallpaper engine built with C++20, Win32, Direct3D 11, and Media Foundation (<code>IMFMediaEngineEx</code>) — no WebView2, no Electron, zero ads, zero telemetry.</p>
+
+        <ul class="pill-row case-pills" aria-label="Core stack">
+          <li class="pill">C++20</li>
+          <li class="pill">Win32</li>
+          <li class="pill">Direct3D 11</li>
+          <li class="pill">Media Foundation</li>
+          <li class="pill">HLSL</li>
+          <li class="pill">Direct2D / Acrylic</li>
+        </ul>
+
+        <div class="case-actions">
+          <a class="btn btn-black" href="https://github.com/codeknight-exe/visor" target="_blank" rel="noopener noreferrer">View on GitHub &#8599;</a>
+          <a class="btn btn-outline-black" href="https://github.com/codeknight-exe/visor/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">Release v1.0.1 &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview & Comparison Table — Deep Forest Green #112E24 -->
+    <section class="case-band band-forest" aria-labelledby="overview-heading">
+      <div class="case-inner">
+        <p class="band-label">Overview</p>
+        <h2 id="overview-heading" class="band-heading">Why Visor?</h2>
+        <div class="prose">
+          <p>Most live wallpaper apps bundle Electron, Chromium, or external players and consume 150&ndash;600+ MB of RAM. Visor splits into two native C++20 executables &mdash; <code>VisorEngine.exe</code> and <code>VisorSettings.exe</code> &mdash; so the background host stays minimal while the Liquid Glass Settings UI exits completely to <code>0 MB</code> when closed.</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Visor README comparison table">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Metric</th>
+                <th scope="col">Lively Wallpaper</th>
+                <th scope="col">Wallpaper Engine</th>
+                <th scope="col">Visor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Stack</th>
+                <td>.NET + <code>mpv.exe</code> / WebView</td>
+                <td>Native C++ + Web</td>
+                <td class="visor-col">Native C++20 (<code>VisorEngine.exe</code> + <code>VisorSettings.exe</code>)</td>
+              </tr>
+              <tr>
+                <th scope="row">Idle / Trimmed RAM</th>
+                <td>~150 &ndash; 350+ MB</td>
+                <td>~40 &ndash; 100 MB</td>
+                <td class="visor-col">~0.25 &ndash; 10 MB (trimmed / shader)</td>
+              </tr>
+              <tr>
+                <th scope="row">Fullscreen Gaming</th>
+                <td>Auto-pause</td>
+                <td>Auto-pause</td>
+                <td class="visor-col">0% CPU/GPU + <code>IDXGIDevice3::Trim()</code> + eco thread priority</td>
+              </tr>
+              <tr>
+                <th scope="row">UI</th>
+                <td>Heavy desktop shell</td>
+                <td>Heavy editor</td>
+                <td class="visor-col">Windows 11 Liquid Glass (Acrylic + Direct2D) &mdash; exits to 0 MB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features — Warm Vintage Cream #F2E6CE -->
+    <section class="case-band band-cream" aria-labelledby="features-heading">
+      <div class="case-inner">
+        <p class="band-label">Features</p>
+        <h2 id="features-heading" class="band-heading">Key Features</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3 class="feature-title">Windows 11 24H2 Desktop Host</h3>
+            <p>Attaches cleanly via <code>Progman &rarr; SHELLDLL_DefView &rarr; Visor &rarr; WorkerW</code> with automatic <code>TaskbarCreated</code> re-attach.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">4 Built-in Native HLSL Shaders</h3>
+            <p>Includes <em>Liquid Obsidian</em>, <em>Aurora Ember</em>, <em>Matte Grain</em>, and <em>Midnight Grid</em> &mdash; no video file required to run.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Zero-Copy Hardware Video Decode</h3>
+            <p>Uses <code>IMFMediaEngineEx</code>, <code>IMFDXGIDeviceManager</code>, and <code>TransferVideoFrame()</code> with audio muted by default.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Event-Driven Smart Auto-Pause</h3>
+            <p>Monitors <code>SetWinEventHook</code>, <code>SHQueryUserNotificationState</code>, and power notifications to pause on fullscreen games, borderless/F11 video, maximized windows, and Battery Saver.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Liquid Glass Settings UI</h3>
+            <p>Transparent Acrylic + Direct2D settings window (<code>VisorSettings.exe</code>) that terminates completely on close so UI RAM drops to <code>0 MB</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Build — Oxblood Crimson #7E1717 -->
+    <section class="case-band band-oxblood" aria-labelledby="arch-heading">
+      <div class="case-inner">
+        <p class="band-label">Stack &amp; Build</p>
+        <h2 id="arch-heading" class="band-heading">Architecture &amp; Build from Source</h2>
+        <div class="arch-grid">
+          <div>
+            <ul class="arch-list">
+              <li><strong>Executables</strong><span><code>VisorEngine.exe</code> &amp; <code>VisorSettings.exe</code></span></li>
+              <li><strong>Language</strong><span>C++20 with Win32 APIs</span></li>
+              <li><strong>Graphics</strong><span>Direct3D 11, Direct2D, HLSL shaders</span></li>
+              <li><strong>Video Pipeline</strong><span>Media Foundation (<code>IMFMediaEngineEx</code>)</span></li>
+              <li><strong>Download</strong><span>Grab both executables from Releases and run <code>VisorSettings.exe</code></span></li>
+            </ul>
+            <p class="note-line">Languages:</p>
+            <ul class="lang-chips" aria-label="GitHub repository languages">
+              <li>C++</li>
+              <li>Batchfile</li>
+              <li>CMake</li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="code-caption">Build from Source (MinGW-w64 UCRT)</p>
+            <pre class="code-block"><code>build.bat</code></pre>
+            <p class="note-line">Requires MinGW-w64 UCRT (<code>g++</code> with C++20 and <code>windres</code>). Outputs <code>build\VisorEngine.exe</code> and <code>build\VisorSettings.exe</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Previous / Next Navigation -->
+    <nav class="project-nav-strip" aria-label="Project navigation">
+      <div class="project-nav-grid">
+        <a class="project-nav-link" href="snabb.html">
+          <span class="project-nav-dir">&#8592; Previous Project</span>
+          <span class="project-nav-name">01 &middot; Snabb</span>
+        </a>
+        <a class="project-nav-link align-right" href="melopair.html">
+          <span class="project-nav-dir">Next Project &#8594;</span>
+          <span class="project-nav-name">03 &middot; MeloPair</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Footer — Jet Black #0E0E0E -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-wordmark">codeknight-exe</p>
+        <p class="footer-sub">Desktop &amp; Android Developer</p>
+      </div>
+      <a class="btn btn-cream" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">github.com/codeknight-exe &#8599;</a>
+      <div class="footer-note">
+        <span>&copy; 2026 codeknight-exe</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects">Work</a>
+    <a href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="nav-top" href="#top">Top &#8593;</a>
+  </nav>
+</body>
+</html>

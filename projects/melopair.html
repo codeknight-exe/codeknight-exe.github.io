@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeloPair &mdash; codeknight-exe</title>
+  <meta name="description" content="MeloPair is a native Kotlin and Jetpack Compose Android music player with dual-deck equal-power crossfading, self-healing stream caching, synced rooms, lyrics, offline playback, and custom DSP effects.">
+  <link rel="canonical" href="https://codeknight-exe.github.io/projects/melopair.html">
+  <meta name="theme-color" content="#7E1717">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="codeknight-exe">
+  <meta property="og:title" content="MeloPair &mdash; codeknight-exe">
+  <meta property="og:description" content="Native Kotlin &amp; Jetpack Compose Android music player with dual-deck equal-power crossfading and self-healing stream caching.">
+  <meta property="og:url" content="https://codeknight-exe.github.io/projects/melopair.html">
+  <meta property="og:image" content="https://codeknight-exe.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MeloPair &mdash; codeknight-exe">
+  <meta name="twitter:description" content="Native Kotlin &amp; Jetpack Compose Android music player with dual-deck crossfading.">
+  <meta name="twitter:image" content="https://codeknight-exe.github.io/og-image.png">
+
+  <link rel="icon" href="../avatar.png" type="image/jpeg">
+  <link rel="stylesheet" href="../styles.css?v=13">
+  <script src="../main.js?v=13" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MeloPair",
+    "description": "Native Kotlin and Jetpack Compose Android music player with dual-deck equal-power crossfading, self-healing stream caching, synced rooms, lyrics, offline playback, and custom DSP effects.",
+    "url": "https://codeknight-exe.github.io/projects/melopair.html",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Android",
+    "softwareVersion": "4.3.26",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "codeRepository": "https://github.com/codeknight-exe/melopair-android",
+    "author": {
+      "@type": "Person",
+      "name": "codeknight-exe",
+      "url": "https://github.com/codeknight-exe"
+    }
+  }
+  </script>
+</head>
+<body id="top" class="theme-melopair">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Desktop Vertical Left Rail -->
+  <aside class="desktop-rail" aria-label="Primary navigation">
+    <a class="rail-avatar" href="../index.html" aria-label="codeknight-exe home">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="40" height="40">
+    </a>
+    <nav class="rail-links">
+      <a class="rail-link" href="../index.html">codeknight-exe</a>
+      <a class="rail-link" href="../index.html#projects" aria-current="page">Projects</a>
+      <a class="rail-link" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <span class="rail-dot" aria-hidden="true"></span>
+  </aside>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="../index.html">
+      <img src="../avatar.png" alt="codeknight-exe logo" width="30" height="30">
+      <span>codeknight-exe</span>
+    </a>
+    <a class="mobile-gh" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+  </header>
+
+  <main id="main">
+    <!-- Header Band — Oxblood Crimson #7E1717 -->
+    <section class="case-hero" aria-labelledby="project-title">
+      <div class="case-inner">
+        <a class="back-link" href="../index.html">&#8592; Back to codeknight-exe</a>
+
+        <div class="case-title-row">
+          <span class="case-index">03</span>
+          <span class="case-platform">Android &middot; GPL-3.0</span>
+        </div>
+
+        <div class="case-heading-row">
+          <img class="case-logo" src="../assets/melopair-logo.png" alt="MeloPair logo" width="88" height="88">
+          <h1 id="project-title" class="case-title">MeloPair</h1>
+        </div>
+        <p class="case-summary">Native Kotlin &amp; Jetpack Compose Android music player with dual-deck equal-power crossfading, self-healing stream caching, synced rooms, lyrics, offline playback, and custom DSP effects.</p>
+
+        <ul class="pill-row case-pills" aria-label="Core stack">
+          <li class="pill">Kotlin</li>
+          <li class="pill">Jetpack Compose</li>
+          <li class="pill">Material 3</li>
+          <li class="pill">Media3 / ExoPlayer</li>
+          <li class="pill">OkHttp</li>
+          <li class="pill">Cloudflare Worker</li>
+        </ul>
+
+        <div class="case-actions">
+          <a class="btn btn-cream" href="https://github.com/codeknight-exe/melopair-android" target="_blank" rel="noopener noreferrer">View on GitHub &#8599;</a>
+          <a class="btn btn-outline-cream" href="https://github.com/codeknight-exe/melopair-android/releases/tag/v4.3.26" target="_blank" rel="noopener noreferrer">Latest Release v4.3.26 &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview — Warm Vintage Cream #F2E6CE -->
+    <section class="case-band band-cream" aria-labelledby="overview-heading">
+      <div class="case-inner">
+        <p class="band-label">Overview</p>
+        <h2 id="overview-heading" class="band-heading">Dual-deck playback engineered to recover.</h2>
+        <div class="prose">
+          <p>MeloPair Android pairs two independent <code>ExoPlayer</code> decks (<code>deckA</code> / <code>deckB</code>) inside <code>DualDeckAudioEngine.kt</code> for gapless preloading and equal-power sinusoidal crossfading (<code>cos</code> / <code>sin</code>). Strict <code>transitionEpoch</code> and leak-proof <code>transitionInProgress</code> state tracking prevent stale async resolves or cancelled crossfades from stopping the active deck.</p>
+          <p>Targeted at <code>minSdk 24</code> through <code>targetSdk 36</code> / <code>compileSdk 36</code>, the app layers self-healing stream caching, custom Media3 audio processors, background <code>MediaSessionService</code> playback, synced rooms, lyrics, offline downloads, and home screen widgets under GPL-3.0.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features — Deep Forest Green #112E24 -->
+    <section class="case-band band-forest" aria-labelledby="features-heading">
+      <div class="case-inner">
+        <p class="band-label">Features</p>
+        <h2 id="features-heading" class="band-heading">Key Features</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3 class="feature-title">Dual-Deck Audio Engine</h3>
+            <p>Two independent <code>ExoPlayer</code> decks (<code>deckA</code> / <code>deckB</code>) deliver gapless preloading and equal-power sinusoidal crossfading (<code>cos</code> / <code>sin</code>).</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Self-Healing Playback &amp; Cache</h3>
+            <p>Validates cached stream URLs via <code>expire=</code> timestamps (invalidated 10 minutes early), clears disk URL cache on launch, and automatically recovers from HTTP <code>403</code>/<code>410</code> by evicting stale URL and <code>MeloPairAudioCache</code> entries.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Resilient Client Config</h3>
+            <p>Remote InnerTube client configuration (<code>InnerTubeClientConfigManager.kt</code>) clears bad configs and falls back to bundled defaults on failure.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Audio DSP Pipeline</h3>
+            <p>3D spatial / 8D orbit audio, mixer EQ &amp; filters, key-lock tempo (<code>SonicAudioProcessor</code>), karaoke vocal cut, loudness guard, sleep fade, silence trimmer, and sub-bass haptics.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Background Media Service</h3>
+            <p>Foreground <code>MediaSessionService</code> (<code>mediaPlayback</code>) with wake lock, Wi-Fi lock, media notification, and automatic audio focus handling.</p>
+          </article>
+          <article class="feature-card">
+            <h3 class="feature-title">Home Screen Widgets</h3>
+            <p>Dedicated playback, lyrics, and vinyl widgets organized under the <code>widget/</code> package.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Architecture — Warm Vintage Cream #F2E6CE -->
+    <section class="case-band band-cream" aria-labelledby="arch-heading">
+      <div class="case-inner">
+        <p class="band-label">Stack &amp; Structure</p>
+        <h2 id="arch-heading" class="band-heading">Tech Stack &amp; Architecture</h2>
+        <div class="arch-grid">
+          <div>
+            <ul class="arch-list">
+              <li><strong>Language / UI</strong><span>Kotlin, Jetpack Compose, Material 3</span></li>
+              <li><strong>Media Playback</strong><span>AndroidX Media3 (<code>ExoPlayer</code> dual-deck + <code>MediaSessionService</code>)</span></li>
+              <li><strong>Networking</strong><span>OkHttp, YouTube Music InnerTube API (<code>VISIONOS</code>, <code>ANDROID_VR</code>, <code>ANDROID</code>, <code>IOS</code>) with JioSaavn fallback</span></li>
+              <li><strong>Caching / Offline</strong><span>Media3 <code>SimpleCache</code> (<code>MeloPairAudioCache</code>), LRU memory cache, offline downloads</span></li>
+              <li><strong>Rooms &amp; Edge</strong><span>Cloudflare Worker (<code>cloudflare-worker/</code>), Firebase Room Sync, local room host server</span></li>
+              <li><strong>SDK Targets</strong><span><code>minSdk 24</code>, <code>targetSdk 36</code>, <code>compileSdk 36</code></span></li>
+              <li><strong>License</strong><span>GPL-3.0</span></li>
+            </ul>
+            <p class="note-line">Languages:</p>
+            <ul class="lang-chips" aria-label="GitHub repository languages">
+              <li>Kotlin</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="code-caption">Repository Layout</p>
+            <pre class="code-block"><code>app/src/main/kotlin/com/melopair/app/
+├── cache/        # SimpleCache, history, commute cache worker
+├── db/           # Local database
+├── engine/       # DualDeckAudioEngine &amp; AudioProcessors
+├── innertube/    # InnerTube resolver, config manager, radio
+├── lyrics/       # Synced lyrics, translation, lyric cards
+├── model/        # Track, queue, UI state models
+├── network/      # OkHttpClient &amp; Cloudflare config
+├── offline/      # Offline download manager
+├── rooms/        # Melo Rooms sync &amp; live audio broadcaster
+├── service/      # MeloPairPlaybackService
+├── stems/        # Multi-stem audio &amp; ONNX separation
+├── sync/         # Cloud &amp; zero-login profile sync
+├── ui/           # Compose screens, components, theme
+└── widget/       # App widgets
+cloudflare-worker/ # Edge config &amp; room worker</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Build & Install — Oxblood Crimson #7E1717 -->
+    <section class="case-band band-oxblood" aria-labelledby="build-heading">
+      <div class="case-inner">
+        <p class="band-label">Build &amp; Install</p>
+        <h2 id="build-heading" class="band-heading">Compile &amp; Run Locally</h2>
+        <div class="build-steps">
+          <div>
+            <p class="code-caption">Requires Android Studio / JDK 17 &amp; Android SDK 36</p>
+            <pre class="code-block"><code># Compile Kotlin
+.\gradlew.bat :app:compileDebugKotlin
+
+# Build debug APK
+.\gradlew.bat :app:assembleDebug
+
+# Install / update on connected device without losing app data
+adb install -r "app\build\outputs\apk\debug\app-debug.apk"</code></pre>
+            <p class="note-line">Release signing is configured locally via <code>keystore.properties</code> (excluded from Git via <code>.gitignore</code>). Third-party licenses are documented in <code>THIRD_PARTY_NOTICES.md</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Previous / Next Navigation -->
+    <nav class="project-nav-strip" aria-label="Project navigation">
+      <div class="project-nav-grid">
+        <a class="project-nav-link" href="visor.html">
+          <span class="project-nav-dir">&#8592; Previous Project</span>
+          <span class="project-nav-name">02 &middot; Visor</span>
+        </a>
+        <a class="project-nav-link align-right" href="snabb.html">
+          <span class="project-nav-dir">Next Project &#8594;</span>
+          <span class="project-nav-name">01 &middot; Snabb</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Footer — Jet Black #0E0E0E -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-wordmark">codeknight-exe</p>
+        <p class="footer-sub">Desktop &amp; Android Developer</p>
+      </div>
+      <a class="btn btn-cream" href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">github.com/codeknight-exe &#8599;</a>
+      <div class="footer-note">
+        <span>&copy; 2026 codeknight-exe</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Navigation -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects">Work</a>
+    <a href="https://github.com/codeknight-exe" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="nav-top" href="#top">Top &#8593;</a>
+  </nav>
+</body>
+</html>
